@@ -5,8 +5,11 @@ stl_cache/
 dfm_env/
 
 # Output files
-*.csv
+dfm_features*.csv
 expert_labels.json
+
+# Keep sample for cloud deployment
+!sample_features.csv
 
 # Models (can be regenerated)
 models/
