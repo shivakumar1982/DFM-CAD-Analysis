@@ -1,0 +1,36 @@
+# Data (too large for git)
+abc_0000_step/
+abc_0000_step_v00.7z
+stl_cache/
+dfm_env/
+
+# Output files
+*.csv
+expert_labels.json
+
+# Models (can be regenerated)
+models/
+models_expert/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Personal files
+*.pdf
+*.jpeg
+*.jpg
+Backup-codes-*.txt

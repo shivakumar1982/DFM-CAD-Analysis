@@ -1,0 +1,10 @@
+cadquery
+pandas
+numpy
+tqdm
+scikit-learn
+xgboost
+joblib
+streamlit
+trimesh
+pyvista
