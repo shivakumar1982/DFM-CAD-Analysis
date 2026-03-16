@@ -1,10 +1,3 @@
-cadquery
+streamlit
 pandas
 numpy
-tqdm
-scikit-learn
-xgboost
-joblib
-streamlit
-trimesh
-pyvista
